@@ -56,6 +56,7 @@ use App\Http\Controllers\RequiredDegreeLevelController;
 use App\Http\Controllers\NotificationSettingsController;
 use App\Http\Controllers\FeaturedJobSubscriptionController;
 use App\Http\Controllers\FeaturedCompanySubscriptionController;
+use App\Http\Controllers\HomeController;
 use Illuminate\Support\Facades\Artisan;
 
 /*
@@ -113,8 +114,11 @@ Route::get('theme-mode', [UserController::class, 'changeThemeMode'])->name('them
 
 Route::any('subscription-update', [SubscriptionController::class, 'updateSubscription'])->name('subscription-update');
 
-//Route::get('/home', [HomeController::class, 'index'])->name('home');
+// Route::get('/home', [HomeController::class, 'index'])->name('home');
 Route::get('/', [Web\WebController::class, 'index'])->name('front');
+
+// Route::get('/demo', [HomeController::class, 'demo'])->name('demo');
+Route::get('/home2', [HomeController::class, 'home2'])->name('home2');
 
 Route::middleware('setLanguage')->group(function () {
     Route::post('news-letter', [Web\WebController::class, 'newsLetter'])->name('news-letter.create');
