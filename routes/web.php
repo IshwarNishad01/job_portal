@@ -118,7 +118,8 @@ Route::any('subscription-update', [SubscriptionController::class, 'updateSubscri
 Route::get('/', [Web\WebController::class, 'index'])->name('front');
 
 // Route::get('/demo', [HomeController::class, 'demo'])->name('demo');
-Route::get('/home2', [HomeController::class, 'home2'])->name('home2');
+Route::get('/home2', [Web\HomeController::class, 'home2'])->name('home2');
+
 Route::prefix('frontweb')
     ->controller(Web\HomeController::class)
     ->group(function () {

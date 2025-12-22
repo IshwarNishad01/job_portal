@@ -94,6 +94,11 @@ class HomeController extends AppBaseController
 
         return response()->json(['results' => $results]);
     }
+     public function home2(): View
+    {
+        return view('front_web.template.test');
+    }
+
     public function about(): View
     {
         return view('front_web.template.about');
