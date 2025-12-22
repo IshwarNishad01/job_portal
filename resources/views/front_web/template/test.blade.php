@@ -56,7 +56,7 @@
                         <!-- overlay -->
                         <div class="opacity-extra-medium bg-black z-index-1"></div>
 
-                        <img src="{{ asset('template/img/slider/slide7.jpg') }}img/slider/slide7.jpg" alt="slide3" class="rev-slidebg">
+                        <img src="{{ asset('template/img/slider/slide7.jpg') }}" alt="slide3" class="rev-slidebg">
 
                         <!-- layer 1 -->
                         <div class="tp-caption tp-resizeme max-style alt-font" id="slide-3-layer-1" data-x="['right','right','center','center']" data-y="['middle','middle','middle','middle']" data-hoffset="['40','40','0','0']" data-voffset="['-100','-100','-100','-120']" data-width="none" data-height="none" data-whitespace="nowrap" data-transform_idle="o:1;" data-transform_in="x:[-175%];y:0px;z:0;rX:0;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;opacity:0.01;s:3000;e:Power3.easeOut;" data-transform_out="s:1000;e:Power3.easeInOut;s:1000;e:Power3.easeInOut;" data-mask_in="x:[100%];y:0;s:inherit;e:inherit;" data-start="1000" data-splitin="chars" data-splitout="none" data-responsive_offset="on" data-elementdelay="0.05" style="z-index: 5; white-space: nowrap; color: #fff; font-weight: 700; text-transform: uppercase;">We Build <span>Solution</span>
