@@ -229,7 +229,7 @@
                         </div>
                         <div class="col-lg-4 col-md-6 items business" data-src="{{ asset('template/img/projects/pro-3.jpg') }}" data-sub-html="<h4 class='text-white'>Online Consulting #03</h4><p>Business Plan</p>">
                             <div class="project-grid">
-                                <div class="project-grid-img"><img alt="..." src="{{ asset('img/projects/pro-3.jpg') }}">
+                                <div class="project-grid-img"><img alt="..." src="{{ asset('template/img/projects/pro-3.jpg') }}">
                                 </div>
                                 <div class="project-grid-overlay">
                                     <div class="w-100">
@@ -251,9 +251,9 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-4 col-md-6 items consulting" data-src="img/projects/pro-5.jpg" data-sub-html="<h4 class='text-white'>Financial Analysis #05</h4><p>Consulting Plan</p>">
+                        <div class="col-lg-4 col-md-6 items consulting" data-src="{{ asset('template/img/projects/pro-5.jpg') }}" data-sub-html="<h4 class='text-white'>Financial Analysis #05</h4><p>Consulting Plan</p>">
                             <div class="project-grid">
-                                <div class="project-grid-img"><img alt="..." src="img/projects/pro-5.jpg">
+                                <div class="project-grid-img"><img alt="..." src="{{ asset('template/img/projects/pro-5.jpg') }}">
                                 </div>
                                 <div class="project-grid-overlay">
                                     <div class="w-100">
@@ -263,9 +263,9 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-lg-4 col-md-6 items business" data-src="img/projects/pro-4.jpg" data-sub-html="<h4 class='text-white'>Business Consulting #06</h4><p>Business Plan</p>">
+                        <div class="col-lg-4 col-md-6 items business" data-src="{{ asset('template/img/projects/pro-4.jpg') }}" data-sub-html="<h4 class='text-white'>Business Consulting #06</h4><p>Business Plan</p>">
                             <div class="project-grid">
-                                <div class="project-grid-img"><img alt="..." src="img/projects/pro-4.jpg">
+                                <div class="project-grid-img"><img alt="..." src="{{ asset('template/img/projects/pro-4.jpg') }}">
                                 </div>
                                 <div class="project-grid-overlay">
                                     <div class="w-100">
@@ -283,7 +283,7 @@
 
         <!-- COUNTER
         ================================================== -->
-        <section class="parallax md" data-overlay-dark="8" data-background="img/bg/bg5.jpg">
+        <section class="parallax md" data-overlay-dark="8" data-background="{{ asset('template/img/bg/bg5.jpg') }}">
             <div class="container">
                 <div class="row align-items-center">
                     <div class="col-lg-5">
@@ -334,7 +334,7 @@
                     <div class="col-md-6 col-lg-3 mt-1-9 text-center">
                         <div class="team-style1">
                             <div class="team-member-img">
-                                <img class="img-responsive" src="img/team/teammember-01.jpg" alt="...">
+                                <img class="img-responsive" src="{{ asset('template/img/team/teammember-01.jpg') }}" alt="...">
                             </div>
                             <div class="text-center mt-4 mb-3 pb-3 border-bottom">
                                 <div class="text-extra-dark-gray font-weight-600 text-uppercase alt-font">Jamara Karle</div>
@@ -362,7 +362,7 @@
                     <div class="col-md-6 col-lg-3 mt-1-9 text-center">
                         <div class="team-style1">
                             <div class="team-member-img">
-                                <img class="img-responsive" src="img/team/teammember-02.jpg" alt="...">
+                                <img class="img-responsive" src="{{ asset('template/img/team/teammember-02.jpg') }}" alt="...">
                             </div>
                             <div class="text-center mt-4 mb-3 pb-3 border-bottom">
                                 <div class="text-extra-dark-gray font-weight-600 text-uppercase alt-font">Keir Prestonly</div>
@@ -390,7 +390,7 @@
                     <div class="col-md-6 col-lg-3 mt-1-9 text-center">
                         <div class="team-style1">
                             <div class="team-member-img">
-                                <img class="img-responsive" src="img/team/teammember-03.jpg" alt="...">
+                                <img class="img-responsive" src="{{ asset('template/img/team/teammember-03.jpg') }}" alt="...">
                             </div>
                             <div class="text-center mt-4 mb-3 pb-3 border-bottom">
                                 <div class="text-extra-dark-gray font-weight-600 text-uppercase alt-font">Finley Walkeror</div>
@@ -418,7 +418,7 @@
                     <div class="col-md-6 col-lg-3 mt-1-9 text-center">
                         <div class="team-style1">
                             <div class="team-member-img">
-                                <img class="img-responsive" src="img/team/teammember-04.jpg" alt="...">
+                                <img class="img-responsive" src="{{ asset('template/img/team/teammember-04.jpg') }}" alt="...">
                             </div>
                             <div class="text-center mt-4 mb-3 pb-3 border-bottom">
                                 <div class="text-extra-dark-gray font-weight-600 text-uppercase alt-font">Niamah Hower</div>
@@ -448,7 +448,7 @@
 
         <!-- TESTIMONIAL
         ================================================== -->
-        <section class="bg-grey md" style="background: url(img/bg/bg6.jpg)">
+        <section class="bg-grey md" style="background: url({{ asset('template/img/bg/bg6.jpg') }})">
             <div class="container">
                 <div class="section-heading">
                     <h2>What Our Client Say</h2>
@@ -484,7 +484,7 @@
                 <div class="row mt-n4">
                     <div class="col-md-6 col-lg-4 mt-4">
                         <article class="card card-style1">
-                            <div class="card-img"><img alt="..." src="img/blog/blog-1.jpg">
+                            <div class="card-img"><img alt="..." src="{{ asset('template/img/blog/blog-1.jpg') }}">
                             </div>
                             <div class="card-body">
                                 <h3 class="display-29 mb-1"><a href="#!">High Quality Support</a></h3>
@@ -499,7 +499,7 @@
                     </div>
                     <div class="col-md-6 col-lg-4 mt-4">
                         <article class="card card-style1">
-                            <div class="card-img"><img alt="..." src="img/blog/blog-2.jpg">
+                            <div class="card-img"><img alt="..." src="{{ asset('template/img/blog/blog-2.jpg') }}">
                             </div>
                             <div class="card-body">
                                 <h3 class="display-29 mb-1"><a href="#!">Research Financial</a></h3>
@@ -514,7 +514,7 @@
                     </div>
                     <div class="col-md-6 col-lg-4 mt-4">
                         <article class="card card-style1">
-                            <div class="card-img"><img alt="..." src="img/blog/blog-3.jpg">
+                            <div class="card-img"><img alt="..." src="{{ asset('template/img/blog/blog-3.jpg') }}">
                             </div>
                             <div class="card-body">
                                 <h3 class="display-29 mb-1"><a href="#!">Intelligent Task Solve</a></h3>
@@ -536,12 +536,12 @@
         <div class="section-clients bg-light">
             <div class="container">
                 <div class="owl-carousel owl-theme clients" id="clients">
-                    <div class="item"><img alt="..." src="img/partners/client-01.png"></div>
-                    <div class="item"><img alt="..." src="img/partners/client-02.png"></div>
-                    <div class="item"><img alt="..." src="img/partners/client-03.png"></div>
-                    <div class="item"><img alt="..." src="img/partners/client-04.png"></div>
-                    <div class="item"><img alt="..." src="img/partners/client-05.png"></div>
-                    <div class="item"><img alt="..." src="img/partners/client-06.png"></div>
+                    <div class="item"><img alt="..." src="{{ asset('template/img/partners/client-01.png') }}"></div>
+                    <div class="item"><img alt="..." src="{{ asset('template/img/partners/client-02.png') }}"></div>
+                    <div class="item"><img alt="..." src="{{ asset('template/img/partners/client-03.png') }}"></div>
+                    <div class="item"><img alt="..." src="{{ asset('template/img/partners/client-04.png') }}"></div>
+                    <div class="item"><img alt="..." src="{{ asset('template/img/partners/client-05.png') }}"></div>
+                    <div class="item"><img alt="..." src="{{ asset('template/img/partners/client-06.png') }}"></div>
                 </div>
             </div>
         </div>
