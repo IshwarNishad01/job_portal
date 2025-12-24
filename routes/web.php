@@ -123,7 +123,7 @@ Route::get('/home2', [Web\HomeController::class, 'home2'])->name('home2');
 Route::prefix('frontweb')
     ->controller(Web\HomeController::class)
     ->group(function () {
-        Route::get('/about-us', 'about')->name('web.about_us');
+        Route::get('/about', 'about')->name('web.about_us');
         Route::get('/services', 'service')->name('web.services');
         Route::get('/blogs', 'blog')->name('web.blogs');
         Route::get('/galleries', 'gallery')->name('web.galleries');

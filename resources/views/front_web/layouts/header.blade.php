@@ -38,48 +38,19 @@
                             @endrole
                         @endauth
 
-                        <li class="nav-item">
+                        {{-- <li class="nav-item">
                             <a class="header-navbar-color text-gray nav-link {{ Request::is('about-us') ? 'header-navbar-color-active' : '' }}"
                                 href="{{ route('front.about.us') }}">{{ __('web.about_us') }}</a>
-                        </li>
-                        <li class="nav-item">
+                        </li> --}}
+                        {{-- <li class="nav-item">
                             <a class="header-navbar-color text-gray nav-link {{ Request::is('contact-us') ? 'header-navbar-color-active' : '' }}"
                                 href="{{ route('front.contact') }}">{{ __('web.contact_us') }}</a>
-                        </li>
-                        <li class="nav-item">
+                        </li> --}}
+                        {{-- <li class="nav-item">
                             <a class="header-navbar-color text-gray nav-link {{ Request::is('posts*') ? 'header-navbar-color-active' : '' }}"
                                 href="{{ route('front.post.lists') }}">{{ __('messages.post.blog') }}</a>
-                        </li>
-                        <li class="nav-item">
-                            <div class="dropdown">
-                                <a class="nav-link text-gray dropdown-toggle language-dropdown-btn" type="button"
-                                     aria-expanded="false">
-                                    {{ getCurrentLanguageName() }}
-                                </a>
-                                <ul class="language-dropdown-menu language-menu">
-                                    @foreach (getUserLanguages() as $key => $value)
-                                        <li class="languageSelection {{ checkLanguageSession() == $key ? 'languageSelection-active' : '' }}"
-                                            data-prefix-value="{{ $key }}">
-                                            <a href="javascript:void(0)"
-                                                class="dropdown-item text-gray d-flex align-items-center {{ checkLanguageSession() == $key ? 'active' : '' }}">
-                                                @if (array_key_exists($key, \App\Models\User::LANGUAGES_IMAGE))
-                                                    @foreach (\App\Models\User::LANGUAGES_IMAGE as $imageKey => $imageValue)
-                                                        @if ($imageKey == $key)
-                                                            <img class="{{ getFrontSelectLanguage() == 'ar' ? 'ms-2' : 'me-2' }} country-flag"
-                                                                src="{{ asset($imageValue) }}" />
-                                                        @endif
-                                                    @endforeach
-                                                @else
-                                                    <i class="fa fa-flag {{ getFrontSelectLanguage() == 'ar' ? 'ms-2' : 'me-2' }} fs-7 text-danger" aria-hidden="true"
-                                                        style="width: 20px;"></i>
-                                                @endif
-                                                {{ $value }}
-                                            </a>
-                                        </li>
-                                    @endforeach
-                                </ul>
-                            </div>
-                        </li>
+                        </li> --}}
+                      
 
                         {{-- <div class="d-flex align-items-center gap-xl-4 gap-3 mt-lg-0 mt-2 ms-xl-3 ms-lg-2">
                             <button class="btn btn-secondary" type="submit">Login</button>
