@@ -46,10 +46,10 @@
                             <a class="header-navbar-color text-gray nav-link {{ Request::is('contact-us') ? 'header-navbar-color-active' : '' }}"
                                 href="{{ route('front.contact') }}">{{ __('web.contact_us') }}</a>
                         </li> --}}
-                        {{-- <li class="nav-item">
+                        <li class="nav-item">
                             <a class="header-navbar-color text-gray nav-link {{ Request::is('posts*') ? 'header-navbar-color-active' : '' }}"
                                 href="{{ route('front.post.lists') }}">{{ __('messages.post.blog') }}</a>
-                        </li> --}}
+                        </li>
                       
 
                         {{-- <div class="d-flex align-items-center gap-xl-4 gap-3 mt-lg-0 mt-2 ms-xl-3 ms-lg-2">

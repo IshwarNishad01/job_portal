@@ -77,7 +77,8 @@ class CandidateController extends AppBaseController
         if ($sectionName == 'resume') {
         }
 
-        if ($sectionName == 'career-informations' || $sectionName == 'cv-builder') {
+        // if ($sectionName == 'career-informations' || $sectionName == 'cv-builder') {
+        if ($sectionName == 'career-informations') {
             $data['candidateExperiences'] = CandidateExperience::where('candidate_id',
                 $user->owner_id)->orderByDesc('id')->get();
             foreach ($data['candidateExperiences'] as $experience) {

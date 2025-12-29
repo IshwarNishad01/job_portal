@@ -55,6 +55,7 @@ class WebRegisterRepository
                     'user_id' => $user->id,
                     'unique_id' => $candidateRepo->getUniqueCandidateId(),
                 ]);
+                $user->email_verified_at = now();
                 $user->update(['owner_id' => $candidate->id, 'owner_type' => Candidate::class]);
                 NotificationSetting::where('key', 'NEW_CANDIDATE_REGISTERED')->first()->value == 1 ?
                     addNotification([
@@ -63,6 +64,9 @@ class WebRegisterRepository
                         Notification::ADMIN,
                         'New Candidate Registered',
                     ]) : false;
+
+                    //   $user->sendEmailVerificationNotification();
+
             } else {
                 $employer = Company::create([
                     'user_id' => $user->id,
@@ -82,8 +86,7 @@ class WebRegisterRepository
                 $subscriptionRepo->createStripeCustomer($user);
             }
 
-            $user->sendEmailVerificationNotification();
-
+          
             DB::commit();
 
             return true;
