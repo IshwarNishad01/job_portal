@@ -100,8 +100,16 @@
                 top: 15% !important;
                 left: 83%;
             }
+
+          
         </style>
     @endif
+
+    <style>
+          body{
+                user-select: none !important;
+            }
+    </style>
     <link href="{{ mix('css/front-pages.css') }}" rel="stylesheet" type="text/css">
 
     @yield('page_css')
@@ -149,9 +157,13 @@
         let currentFrontLang = "{{ session()->get('languageName') ?? 'en' }}";
         let lancode = "{{ getFrontSelectLanguage() }}";
         Lang.setLocale(currentFrontLang);
+
+  document.addEventListener('contextmenu', function (e) {
+    e.preventDefault();
+  });
+
     </script>
      <script src="{{ asset('assets/js/custom/custom.js') }}"></script>
-
     </body>
 
 </html>

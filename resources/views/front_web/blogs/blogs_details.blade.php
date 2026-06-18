@@ -144,7 +144,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="comments py-60">
+                        {{-- <div class="comments py-60">
                             <h5 class="comment-lable fs-4 mb-3 text-secondary @if (count($comments) == 0) d-none @endif">@lang('web.web_blog.comments') <span class="comment-count"
                                     id="post-comment">({{ count($comments) }})</span></h5>
                             <div class="row comment-box">
@@ -247,7 +247,7 @@
                                 </div>
                             </div>
                             {{ Form::close() }}
-                        </div>
+                        </div> --}}
                     </div>
                 </div>
             </div>

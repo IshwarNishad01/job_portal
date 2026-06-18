@@ -94,4 +94,37 @@ class HomeController extends AppBaseController
 
         return response()->json(['results' => $results]);
     }
+     public function home2(): View
+    {
+        return view('front_web.template.test');
+    }
+
+    public function about(): View
+    {
+        return view('front_web.template.about');
+    }
+
+    public function service(): View
+    {
+        return view('front_web.template.services');
+    }
+
+    public function contact(): View
+    {
+        return view('front_web.template.contact');
+    }
+
+    public function blog(): View
+    {
+        return view('front_web.template.blog');
+    }
+    public function gallery(): View
+    {
+        return view('front_web.template.gallery');
+    }
+
+    public function product(): View
+    {
+        return view('front_web.template.products');
+    }
 }

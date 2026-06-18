@@ -23,4 +23,12 @@ class HomeController extends Controller
     {
         return view('front_web.home.home');
     }
+
+       public function home2(): View
+    {
+        return view('front_web.template.test');
+    }
+
+
+    
 }

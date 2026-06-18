@@ -109,14 +109,14 @@
                                     </span> {{ (Str::limit(__('messages.user.change_password'),20,'...')) }}
                                 </a>
                             </li>
-                            <li>
+                            {{-- <li>
                                 <a class="dropdown-item text-gray-900 changeLanguageModal {{ checkLanguageSession() == 'ar' ? 'text-end' : '' }}"
                                    href="javascript:void(0)" data-id="{{ getLoggedInUserId() }}">
                                     <span class="dropdown-icon {{ checkLanguageSession() == 'ar' ? 'ms-4' : 'me-4' }} text-gray-600">
                                         <i class="fa-solid fa-globe"></i>
                                     </span> {{ (Str::limit(__('messages.user_language.change_language'),20,'...')) }}
                                 </a>
-                            </li>
+                            </li> --}}
                             <li>
                                 <a class="dropdown-item text-gray-900 {{ checkLanguageSession() == 'ar' ? 'text-end' : '' }}" href="{{ url('logout') }}"
                                    onclick="event.preventDefault(); localStorage.clear();  document.getElementById('logout-form').submit();">
