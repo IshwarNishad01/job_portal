@@ -11,13 +11,15 @@ use Rappasoft\LaravelLivewireTables\Views\Filters\SelectFilter;
 class CompanyTable extends LivewireTableComponent
 {
     protected $model = Company::class;
-    protected string $tableName = 'employers';
+    // protected string $tableName = 'employers';
+    public  string $tableName = 'employers';
     protected $listeners = ['resetPage', 'refreshDatatable' => '$refresh', 'changeFeaturedCompany', 'changeStatusFilter'];
 
     public $showButtonOnHeader = true;
     public $showFilterOnHeader = true;
     public $featured = Company::ALL;
     public $status = Company::ALL;
+    
 
     public $buttonComponent = 'companies.table_components.add_button';
     public array $filterComponents = ['companies.table_components.filter',Company::IS_FEATURED,Company::STATUS];

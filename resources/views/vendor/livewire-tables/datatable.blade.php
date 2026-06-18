@@ -18,7 +18,7 @@
             <x-slot name="thead">
                 <x-livewire-tables::table.th.reorder x-cloak x-show="currentlyReorderingStatus" />
                 <x-livewire-tables::table.th.bulk-actions :displayMinimisedOnReorder="true" />
-                <x-livewire-tables::table.th.collapsed-columns />
+                <x-livewire-tables::table.th.collapsed-columns />               
 
                 @foreach ($columns as $index => $column)
                     @continue($column->isHidden())

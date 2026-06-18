@@ -54,14 +54,14 @@
         aria-orientation="vertical"
         aria-labelledby="filters-menu"
     >
-        @foreach ($component->getVisibleFilters() as $filter)
+        @foreach ($component->getVisibleFilters() as $filters)
             <div class="py-1" role="none">
                 <div
                     class="block px-4 py-2 text-sm text-gray-700 space-y-1"
                     role="menuitem"
-                    id="{{ $tableName }}-filter-{{ $filter->getKey() }}-wrapper"
+                    id="{{ $tableName }}-filter-{{ $filters->getKey() }}-wrapper"
                 >
-                    {{ $filter->setGenericDisplayData($filterGenericData)->render() }}
+                    {{ $filters->setGenericDisplayData($filterGenericData)->render() }}
                 </div>
             </div>
         @endforeach
